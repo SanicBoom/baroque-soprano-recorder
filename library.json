@@ -1,0 +1,33 @@
+{
+  "name": "baroque-soprano-recorder",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "staccato_as4_rr1": "staccato/SopRecorder_Stac_A#4_rr1_Main.wav",
+    "staccato_as5_rr1": "staccato/SopRecorder_Stac_A#5_rr1_Main.wav",
+    "staccato_c4_rr1": "staccato/SopRecorder_Stac_C4_rr1_Main.wav",
+    "staccato_c5_rr1": "staccato/SopRecorder_Stac_C5_rr1_Main.wav",
+    "staccato_d4_rr1": "staccato/SopRecorder_Stac_D4_rr1_Main.wav",
+    "staccato_d5_rr1": "staccato/SopRecorder_Stac_D5_rr1_Main.wav",
+    "staccato_e4_rr1": "staccato/SopRecorder_Stac_E4_rr1_Main.wav",
+    "staccato_e5_rr1": "staccato/SopRecorder_Stac_E5_rr1_Main.wav",
+    "staccato_fs4_rr1": "staccato/SopRecorder_Stac_F#4_rr1_Main.wav",
+    "staccato_fs5_rr1": "staccato/SopRecorder_Stac_F#5_rr1_Main.wav",
+    "staccato_g5_rr1": "staccato/SopRecorder_Stac_G5_rr1_Main.wav",
+    "staccato_gs4_rr1": "staccato/SopRecorder_Stac_G#4_rr1_Main.wav",
+    "sustain_as4_rr1": "sustain/SopRecorder_Sus_A#4_rr1_Main.wav",
+    "sustain_as5_rr1": "sustain/SopRecorder_Sus_A#5_rr1_Main.wav",
+    "sustain_c4_rr1": "sustain/SopRecorder_Sus_C4_rr1_Main.wav",
+    "sustain_c5_rr1": "sustain/SopRecorder_Sus_C5_rr1_Main.wav",
+    "sustain_c6_rr1": "sustain/SopRecorder_Sus_C6_rr1_Main.wav",
+    "sustain_d4_rr1": "sustain/SopRecorder_Sus_D4_rr1_Main.wav",
+    "sustain_d5_rr1": "sustain/SopRecorder_Sus_D5_rr1_Main.wav",
+    "sustain_e4_rr1": "sustain/SopRecorder_Sus_E4_rr1_Main.wav",
+    "sustain_e5_rr1": "sustain/SopRecorder_Sus_E5_rr1_Main.wav",
+    "sustain_fs4_rr1": "sustain/SopRecorder_Sus_F#4_rr1_Main.wav",
+    "sustain_fs5_rr1": "sustain/SopRecorder_Sus_F#5_rr1_Main.wav",
+    "sustain_g5_rr1": "sustain/SopRecorder_Sus_G5_rr1_Main.wav",
+    "sustain_gs4_rr1": "sustain/SopRecorder_Sus_G#4_rr1_Main.wav"
+  }
+}
