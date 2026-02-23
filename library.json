@@ -29,5 +29,85 @@
     "sustain_fs5_rr1": "sustain/SopRecorder_Sus_F#5_rr1_Main.wav",
     "sustain_g5_rr1": "sustain/SopRecorder_Sus_G5_rr1_Main.wav",
     "sustain_gs4_rr1": "sustain/SopRecorder_Sus_G#4_rr1_Main.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "C4",
+      "sample": "staccato_c4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "staccato_d4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E4",
+      "sample": "staccato_e4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#4",
+      "sample": "staccato_fs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#4",
+      "sample": "staccato_gs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#4",
+      "sample": "staccato_as4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "staccato_c5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D5",
+      "sample": "staccato_d5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "staccato_e5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#5",
+      "sample": "staccato_fs5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "staccato_g5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#5",
+      "sample": "staccato_as5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "sustain_c6_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
